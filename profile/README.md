@@ -21,4 +21,3 @@ If you have expertise, GPUs, data, or just the will to help keep frontier AI ope
 - Website: [osailabs.org](https://osailabs.org)
 - GitHub: [github.com/osailabs](https://github.com/osailabs)
 - Hugging Face: [huggingface.co/OSAILABS](https://huggingface.co/OSAILABS)
-- Policy & advocacy sister effort: [osaidefense.org](https://osaidefense.org)
